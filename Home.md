@@ -1,4 +1,3 @@
-
 # Practical knowledge about the legal side of Game Development
 
 “I am [Pol Bosch](https://www.linkedin.com/in/pol-bosch-27b507140/), student of the [Bachelor’s Degree in Video Games by UPC at CITM](https://www.citm.upc.edu/ing/estudis/graus-videojocs/). This content is generated for the second year’s subject Project 2, under supervision of lecturer [Ricard Pillosu](https://es.linkedin.com/in/ricardpillosu).”
@@ -61,19 +60,20 @@ Companies and why are they useful will be our first topic. The second topic will
  
   * Other common clauses in contracts [here](https://www.legalmatch.com/law-library/article/common-clauses-in-a-contract.html).
 
-## Types of Contracts:
+# Types of Contracts:
 The most common in our industry
 
-### License Agreement: copyright license/trademark license….
-* Between someone that owns a license (licensor) and someone who is authorized to use it (licensee)
+## License Agreement: 
+* Between someone that owns a license (licensor) and someone who is authorized to use it (licensee).
 * They transfer IP rights
 * Having a license of IP rights may permit you develop/create, sell/distribute
 * What to specify:
   * **Definition**
   * **Duration**
   * **Permitted uses**
-### Non Disclosure Agreements (NDAs): or contract of confidentiality.
-* Between someone telling confidential information and someone receiving it
+  
+## Non Disclosure Agreements (NDAs):
+* Between someone telling confidential information and someone receiving it (also named contract of confidentiality)
 * When doing interviews, game pitches or if you happen to work on a confidential project.
 * They are the only way to protect what copyright can’t (IDEAS/MECHANICS), or non-public info.
 * What to specify:
@@ -84,7 +84,7 @@ The most common in our industry
   * **Obligations**
   * **They can say “No”**
 
-### Work for Hire Agreements: 
+## Work for Hire Agreements: 
 * Between developer and contractor.
 * This agreement is what gives the IP rights to the hiring company/studio.
 * Very important to be clear so there no disasters.
@@ -95,17 +95,17 @@ The most common in our industry
   * **Time of performance/Termination**: how long and the right to end the contract and what happens.
   * **Indemnification/ Warranties**: the promises and what happens if they are not respected.
 
-### Development Agreements: 
+## Development Agreements: 
 * Between a client or funder and the developer (when a studio makes a game for someone else, they get hired)
-* What to specify
+* What to specify:
   * **Ip rights**: they will be for the contractor. You should aim always to not give those rights until they pay you what was accorded. And also reclaim what is called “developer tools” fr example code libraries, engines, that you may want to use for other games in the future. so make sure those right are not given but licensed so they can’t reclaim them or even reverse engineer.
   * **Payment**: clear what, how, when.
 Amount of work: very clear (GDD) what features, how many. And specify what happens if they make you do more than accorded. Change orders should be the way to go so they have to sign 
   * **Termination**: be able to get out of a bad deal, to claim what is owed. And also if the client can break the contract for convenience, if you will get a kill fee, or paid until the last milestone so you are not left out on the street without pants.
   * **Indemnification/Warranties**: often promising that the game will be entirely free of any infringing material, completel of them. Be careful with hidden easter eggs that they not may like.
 
-### Publishing Agreements:
-between a publisher and a developer (publisher funder/publisher helper)
+## Publishing Agreements:
+* Between a publisher and a developer (publisher funder/publisher helper)
 * You may not need a publisher but you need the agreement want one.
 * What to specify:
   * **Ip rights**: make sure you are licensing them to sell the game not giving them the rights (the game basically) and that there’s not any trick (if you are late they own it or some shit). And also that there’s details on that license you are giving(how long, how broad geografically, which platforms, and which PRODUCTS,(sequels,dlcs,een merchandising))
@@ -113,7 +113,7 @@ between a publisher and a developer (publisher funder/publisher helper)
   * **Obligations**: Publish and promote the game is not enough, dig deeper. (money, marketing plan, time, location how, etc.)
   * **Termination**: If you are not okay with the work of the publisher you may want to terminate the contract or limit the time or ask for a minimum revenue condition.
 
-### End User License Agreements (EULAs)
+## End User License Agreements (EULAs)
 * Between the developer and the players.
 * Before anyone downloads or plays the game, even for beta.
 * Control you responsibility by Imposing obligations on players.
@@ -158,14 +158,14 @@ Basically involves all aspects of the game.
 * Be careful with generic or close to generic names.
 * The ™ doesn’t give you anything, works like a signal that you intend to register later.
 
-### Patents:
+## Patents:
 * Novel, useful, non-obvious inventions.
 * VERY EXPENSIVE
 * Long application process
 * Hard to enforce.
 * Not relevant for developers (too much money, efford for not enough warranty)
 
-### Trade Secrets:
+## Trade Secrets:
 * Information that you keep secret and may give you advantage because of it.
 * For example GDD, Marketing strategies, customer/mailing lists etc.
 * How to protect this information:
@@ -174,7 +174,7 @@ Basically involves all aspects of the game.
 * Through contacts (NDA’s)
 * Be careful about trade secrets of others that you are not supposed to know.
 
-### Right of Publicity:
+## Right of Publicity:
 * Commercial use of individual name/likeness right
 * Get permission to use someone’s name.
 * Or parody enough so you can denial (risky)  
@@ -186,7 +186,7 @@ Basically involves all aspects of the game.
 ## Copyright: 
 Having a copyright does not mean that it won’t be infringed by other people.
 
-### Enforcing (the case when your copyright is infringed):
+### Enforcing
 * There can be cases of cloning, Cracking/piracy , Copied assets…
 * There can be other cases like Streaming, Let’s PLays, Fan Arts/Fictions. You may be okay with.
 * Copyright lets you choose. Select what is fine and what is not fine, and whenever you decide to. You can specifically enforce.
@@ -198,7 +198,7 @@ Having a copyright does not mean that it won’t be infringed by other people.
   5. DMCA (Digital Millennium Copyright Ban) takedown notice to the host(youtube, steam, play store, etc.
   6. Sue as final and most serious (and expensive) method. 
 
-### Avoid infringing (the case in which you infringe copyright):
+### Avoid infringing
 * Have in mind the exceptions to copyright:
   * Ideas/Mechanics/Genre
   * Generic concepts
@@ -247,14 +247,73 @@ Having a copyright does not mean that it won’t be infringed by other people.
 
 ---
 
+# Available licenses:
+Free useful and most relevant (in my opinion) tools: 
+* [GitHub](https://github.com/) (The most obvious and important tool)
+
+### 2D Art:
+* [paint.net](https://www.getpaint.net/index.html)
+* [Inkscape](https://inkscape.org/) (vector graphics) 
+* [TexturePacker](https://www.codeandweb.com/texturepacker)
+* [DragonBones](http://dragonbones.com/en/index.html#.XMcMIegzaUk) (Skeleton Animation, like Spine) 
+* [Krita](https://krita.org/en/) (2D painting with animation support)
+* [Tiled](https://www.mapeditor.org/) (You should already know about that one) 
+* [Gimp](https://www.gimp.org/) (photoshop is better) 
+* [Piskel](https://www.piskelapp.com/) (Personal recomendation for pixelart animation)
+
+### 3D Art:
+* [MagicaVoxel](https://ephtracy.github.io/)(3d modelling with pixels, kinda like minecraft) 
+* [Blender](https://www.blender.org/)
+
+### Sound:
+* [Audacity](https://www.audacityteam.org/)
+
+### Code:
+_Probably a lot more_
+* [Visual Studio](https://visualstudio.microsoft.com) and [Visual Studio Code](https://code.visualstudio.com/)
+* [JetBrains](https://www.jetbrains.com/)
+
+### C++ Libraries:
+_Also probably a lot more_
+* [SDL](https://www.libsdl.org/)
+* Box2D(http://box2d.org/about/)
+* SIGIL(http://www.libsigil.com/)
+
+### Engines:
+_Check this [Engines by Language](https://youtu.be/TQyAZiX8oC0) Series of videos_
+* [Unity](https://unity3d.com/unity)
+* [Unreal engine](https://www.unrealengine.com/en-US/) (They ask for a 5% royalty) 
+* [CryEngine](https://www.cryengine.com/)
+* [Lumberyard](https://aws.amazon.com/lumberyard/) (Amazon game engine based on CryEngine) 
+* [Godot](https://godotengine.org/)
+* [MonoGame](http://www.monogame.net/)
+* [Armory](https://armory3d.org/) (Blender Integration) 
+
+### 2D Engines:
+* [Defold](https://www.defold.com/)
+* [Cocos2D](https://cocos2d-x.org/)
+* [Corona](https://coronalabs.com/)
+* [GameSalad](https://gamesalad.com/developers/)
+* [Phaser](http://phaser.io/) (Flash/Adobe Animation Integration) 
+
+### "Anti-code" Engines:
+* [Gamemaker: Studio](https://www.yoyogames.com/gamemaker) (Free version) 
+* [Stencyl](http://www.stencyl.com/)
+* [Construct 2](https://www.scirra.com/construct2)
+* [PlayCanvas 3D](https://playcanvas.com/)
+
+ 
+
+---
+
 # Summary: 
-### Copyright protects almost all your content, it’s powerful and gives you selective enforcement rights.
-### Plan, search, register ahead trademarks, and enforce your rights to keep them relevant.
-### Use contracts, don’t cut corners on them and never sign anything you did not read carefully.
-### Rights and contracts don’t enforce themselves.
-### Don’t use other people’s stuff without permission.
-### Privacy should not be overlooked.
-### Consider the help/advice of a lawyer.
+* **Copyright protects almost all your content, it’s powerful and gives you selective enforcement rights.**
+* **Plan, search, register ahead trademarks, and enforce your rights to keep them relevant.**
+* **Use contracts, don’t cut corners on them and never sign anything you did not read carefully.**
+* **Rights and contracts don’t enforce themselves.**
+* **Don’t use other people’s stuff without permission.**
+* **Privacy should not be overlooked.**
+* **Consider the help/advice of a lawyer.**
 
 
 
