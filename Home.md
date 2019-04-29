@@ -302,16 +302,16 @@ _Check this [Engines by Language](https://youtu.be/TQyAZiX8oC0) Series of videos
 * [Construct 2](https://www.scirra.com/construct2)
 * [PlayCanvas 3D](https://playcanvas.com/)
 
- 
-
 ---
 
 # Summary: 
+_Some tips to take away_
 * **Copyright protects almost all your content, it’s powerful and gives you selective enforcement rights.**
 * **Plan, search, register ahead trademarks, and enforce your rights to keep them relevant.**
 * **Use contracts, don’t cut corners on them and never sign anything you did not read carefully.**
 * **Rights and contracts don’t enforce themselves.**
 * **Don’t use other people’s stuff without permission.**
+* **Know what you use**
 * **Privacy should not be overlooked.**
 * **Consider the help/advice of a lawyer.**
 
